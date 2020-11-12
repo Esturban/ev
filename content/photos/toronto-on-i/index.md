@@ -1,5 +1,5 @@
 ---
-date: "2020-01-21"
+date: "2018-08-21"
 image: IMG_7666.jpg
 title: Scarborough Bluffs - Toronto, ON
 type: gallery
@@ -14,4 +14,13 @@ is a steep-sided escarpment along the ridge of Lake Ontario in Toronto, Ontario,
 
 Bluffer's Park is definitely a must see, but specifically there are such beautiful parts to the area that exploring it is mildly rewarding to find a small oasis along the coast line.  
 
-<iframe width="425" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://www.openstreetmap.org/export/embed.html?bbox=-79.27854537963869%2C43.67967974037159%2C-79.11787033081056%2C43.76242903829086&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/#map=13/43.7211/-79.1982&amp;layers=N">View Larger Map</a></small>
+### Hidden Beach  
+
+The location below is the spot in the primary picture which I encourage everyone from TOronto to check out to escape a bit of the city vibes while not having to go too far.  
+{{<osm mapName = "doris-mccarthy-48475_522209"  >}}
+
+  
+I love my city and the remarkable bite-sized beauty it has amidst the urban jungle.  
+
+For other recommendations on what to check out, [drop me a line](mailto:me@estebanvalencia.com?subject=estebanvalencia.com%20Contact). 
+
